@@ -1,0 +1,14 @@
+{
+  "run_timestamp": "2026-03-26T13:47:34.293486+00:00",
+  "source_url": "https://www.trustpilot.com/review/www.amazon.com",
+  "total_reviews_scraped": 740,
+  "successfully_analyzed": 740,
+  "failed_reviews": 0,
+  "llm_model": "gpt-3.5-turbo",
+  "token_usage": {
+    "prompt_tokens": 46075,
+    "completion_tokens": 18737,
+    "total_tokens": 64812
+  },
+  "estimated_cost_usd": 0.051143
+}

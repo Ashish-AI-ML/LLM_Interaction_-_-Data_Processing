@@ -1,0 +1,26 @@
+# Web Scraping
+requests>=2.31.0
+curl_cffi>=0.7.0
+playwright>=1.40.0
+playwright-stealth>=1.0.6
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# LLM Integration
+openai>=1.12.0
+tiktoken>=0.6.0
+
+# Data Processing
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Text Processing
+nltk>=3.8.0
+ftfy>=6.1.0
+python-dateutil>=2.8.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Testing (dev)
+pytest>=7.4.0
